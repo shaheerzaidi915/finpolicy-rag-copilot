@@ -1,5 +1,4 @@
 import os
-from fastembed import TextEmbedding
 import json
 from typing import AsyncGenerator
 from google import genai
@@ -8,19 +7,25 @@ from app.db import get_connection
 
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
-embed_model = TextEmbedding(
-    model_name="BAAI/bge-small-en-v1.5",
-    cache_dir="/tmp/fastembed_cache",
-)
-
+EMBEDDING_MODEL = "gemini-embedding-001"
 CHAT_MODEL = "gemini-3.5-flash-lite"
 
 async def get_embedding(text: str) -> list[float]:
-    return list(embed_model.embed([text.replace("\n", " ")]))[0].tolist()
+    response = await client.aio.models.embed_content(
+        model=EMBEDDING_MODEL,
+        contents=text.replace("\n", " "),
+        config=types.EmbedContentConfig(output_dimensionality=384),
+    )
+    return response.embeddings[0].values
 
 async def get_embeddings_batch(texts: list[str]) -> list[list[float]]:
     cleaned = [t.replace("\n", " ") for t in texts]
-    return [vec.tolist() for vec in embed_model.embed(cleaned)]
+    response = await client.aio.models.embed_content(
+        model=EMBEDDING_MODEL,
+        contents=cleaned,
+        config=types.EmbedContentConfig(output_dimensionality=384),
+    )
+    return [e.values for e in response.embeddings]
 
 
 def retrieve_hybrid_chunks(query: str, query_embedding: list[float], top_k: int = 5) -> list[dict]:

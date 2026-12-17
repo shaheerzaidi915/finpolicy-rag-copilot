@@ -33,8 +33,10 @@ async def ingest_pdf(file_bytes: bytes, doc_name: str) -> int:
         return 0
 
     records = []
-    batch_size = 100
+    batch_size = 80
     for i in range(0, len(raw_items), batch_size):  
+        if i > 0:
+            await asyncio.sleep(62)
         batch = raw_items[i : i + batch_size]
         embeddings = await get_embeddings_batch([item[2] for item in batch])
         for (d_name, p_num, chunk_txt), emb in zip(batch, embeddings):

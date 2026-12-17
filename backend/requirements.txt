@@ -1,7 +1,6 @@
 fastapi
 uvicorn
 google-genai
-fastembed
 psycopg[binary]
 pgvector
 pypdf
