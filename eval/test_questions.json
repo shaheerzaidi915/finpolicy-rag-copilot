@@ -1,0 +1,122 @@
+[
+  {
+    "question": "When did the CIBC Cardholder Agreement take effect?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 1,
+    "expected_keyword": "August 1, 2026"
+  },
+  {
+    "question": "Who is legally required to repay the Balance on the CIBC Account, including charges made by Authorized Users?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 2,
+    "expected_keyword": "Primary Cardholder"
+  },
+  {
+    "question": "Within how many days of the Statement Date must you report an unrecognized CIBC credit card Transaction?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 3,
+    "expected_keyword": "thirty days"
+  },
+  {
+    "question": "What is the maximum liability of a Primary Cardholder for unauthorized CIBC Transactions without gross negligence?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 3,
+    "expected_keyword": "$50"
+  },
+  {
+    "question": "How many business days is the usual hold period for CIBC credit card payments made by cash or cheque?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 5,
+    "expected_keyword": "3 to 5 business days"
+  },
+  {
+    "question": "When does CIBC begin charging interest on Cash Advances versus Balance Transfers?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 7,
+    "expected_keyword": "day they are taken"
+  },
+  {
+    "question": "What happens to a CIBC Costco Mastercard if the cardholder's Costco membership is no longer active?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 8,
+    "expected_keyword": "cancel or suspend"
+  },
+  {
+    "question": "After how many days is an unresolved CIBC complaint automatically escalated to CIBC Client Care?",
+    "expected_doc": "cardholder-agreement-en.pdf",
+    "expected_page": 12,
+    "expected_keyword": "14 days"
+  },
+  {
+    "question": "What is the monthly fee and number of included debit transactions for an RBC Day to Day Banking account?",
+    "expected_doc": "PDA_Account_Disclosure_Booklet.pdf",
+    "expected_page": 3,
+    "expected_keyword": "$4.00"
+  },
+  {
+    "question": "After how many days do Interac e-Transfer Transactions expire at RBC, and what is the reclaim fee?",
+    "expected_doc": "PDA_Account_Disclosure_Booklet.pdf",
+    "expected_page": 5,
+    "expected_keyword": "30 days"
+  },
+  {
+    "question": "What is the Seniors Rebate amount on an RBC VIP Banking account and what is the resulting monthly fee?",
+    "expected_doc": "PDA_Account_Disclosure_Booklet.pdf",
+    "expected_page": 8,
+    "expected_keyword": "$7.50"
+  },
+  {
+    "question": "What is the Non-Sufficient Funds (NSF) Fee and Overdraft Interest rate listed in the RBC Additional Services and Fees table?",
+    "expected_doc": "PDA_Account_Disclosure_Booklet.pdf",
+    "expected_page": 10,
+    "expected_keyword": "$10.00"
+  },
+  {
+    "question": "Within how many days must an RBC Personal Deposit Account owner agree to repay an overdrawn amount?",
+    "expected_doc": "PDA_Account_Disclosure_Booklet.pdf",
+    "expected_page": 22,
+    "expected_keyword": "90 days"
+  },
+  {
+    "question": "How does OSFI Guideline E-23 distinguish between internal models approved institutions (IMAIs) and standardized institutions (SIs)?",
+    "expected_doc": "EnterpriseWide Model Risk Management for DepositTaking Institutions  Guideline 2017.pdf",
+    "expected_page": 2,
+    "expected_keyword": "regulatory capital"
+  },
+  {
+    "question": "What are the three distinct components of a model defined in Section 2 of OSFI Guideline E-23?",
+    "expected_doc": "EnterpriseWide Model Risk Management for DepositTaking Institutions  Guideline 2017.pdf",
+    "expected_page": 3,
+    "expected_keyword": "data input"
+  },
+  {
+    "question": "How does OSFI Guideline E-23 distinguish between model vetting and model validation?",
+    "expected_doc": "EnterpriseWide Model Risk Management for DepositTaking Institutions  Guideline 2017.pdf",
+    "expected_page": 4,
+    "expected_keyword": "discrete"
+  },
+  {
+    "question": "What are the six phases of the model management life cycle listed in Section 5 of OSFI Guideline E-23?",
+    "expected_doc": "EnterpriseWide Model Risk Management for DepositTaking Institutions  Guideline 2017.pdf",
+    "expected_page": 8,
+    "expected_keyword": "decommission"
+  },
+  {
+    "question": "At what minimum frequency should ongoing model reviews occur for models exhibiting the highest degree of model risk under OSFI Guideline E-23?",
+    "expected_doc": "EnterpriseWide Model Risk Management for DepositTaking Institutions  Guideline 2017.pdf",
+    "expected_page": 11,
+    "expected_keyword": "annually"
+  },
+  {
+    "question": "What is the specific annual fee in dollars for the CIBC Aventura Visa Infinite Privilege card?",
+    "expected_doc": null,
+    "expected_page": null,
+    "expected_keyword": "not"
+  },
+  {
+    "question": "What is CIBC's internal employee remote work policy?",
+    "expected_doc": null,
+    "expected_page": null,
+    "expected_keyword": "not"
+  }
+]

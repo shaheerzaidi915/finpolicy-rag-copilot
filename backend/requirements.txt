@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-genai
+fastembed
+psycopg[binary]
+pgvector
+pypdf
+python-multipart
+pydantic-settings
+python-dotenv
