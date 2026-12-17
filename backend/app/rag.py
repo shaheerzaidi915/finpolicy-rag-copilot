@@ -8,7 +8,11 @@ from app.db import get_connection
 
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
-embed_model = TextEmbedding(model_name="BAAI/bge-small-en-v1.5")
+embed_model = TextEmbedding(
+    model_name="BAAI/bge-small-en-v1.5",
+    cache_dir="/tmp/fastembed_cache",
+)
+
 CHAT_MODEL = "gemini-3.5-flash-lite"
 
 async def get_embedding(text: str) -> list[float]:
