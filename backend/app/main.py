@@ -6,7 +6,10 @@ from app.routes import router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    init_db()
+    try:
+        init_db()
+    except Exception as e:
+        print(f"DB init skipped/already initialized: {e}")
     yield
 
 app = FastAPI(title="FinPolicy RAG Copilot API", lifespan=lifespan)
